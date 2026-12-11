@@ -9,6 +9,9 @@
     <string name="notification_pin_title">需要 AirPlay PIN 码</string>
     <string name="notification_pin_text">PIN 码：%1$s</string>
     <string name="stop_service">停止</string>
+    <string name="media_prev">上一首</string>
+    <string name="media_pause">暂停</string>
+    <string name="media_next">下一首</string>
 
     <!-- Tabs -->
     <string name="tab_overview">概览</string>
@@ -198,7 +201,7 @@
     <string name="debug_jitter">抖动：%1$s</string>
     <string name="debug_audio">%1$s  接收端：%2$d%%  发送端：%3$d%%</string>
     <string name="debug_audio_buffer">缓冲：%1$d 毫秒（目标：%2$d 毫秒）</string>
-    <string name="debug_audio_glitch">卡顿：trim=%1$d drop=%2$d sil=%3$d ur=%4$d xrun=%5$d</string>
+    <string name="debug_audio_glitch">断音：trim=%1$d drop=%2$d sil=%3$d ur=%4$d xrun=%5$d</string>
     <string name="debug_audio_decode">解码：%1$s</string>
     <string name="debug_clients">发送端：%1$d</string>
 </resources>

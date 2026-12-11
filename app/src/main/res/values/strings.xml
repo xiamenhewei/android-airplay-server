@@ -9,6 +9,10 @@
     <string name="notification_pin_title">AirPlay PIN Required</string>
     <string name="notification_pin_text">PIN: %1$s</string>
     <string name="stop_service">Stop</string>
+    <!-- Media notification action buttons: labels must go through resources so they follow the system language -->
+    <string name="media_prev">Previous</string>
+    <string name="media_pause">Pause</string>
+    <string name="media_next">Next</string>
 
     <!-- Tabs -->
     <string name="tab_overview">Overview</string>
