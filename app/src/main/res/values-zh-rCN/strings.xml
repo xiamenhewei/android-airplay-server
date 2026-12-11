@@ -100,20 +100,20 @@
     <string name="setting_allow_new_conn_desc">有新发送端接入时，断开当前发送端</string>
 
     <!-- Settings: Display -->
-    <string name="setting_idle_preview">待机画面预览</string>
+    <string name="setting_idle_preview">空闲时显示画面</string>
     <string name="setting_idle_preview_desc">等待连接时也显示视频画面</string>
     <string name="setting_auto_fullscreen">自动进入全屏</string>
     <string name="setting_auto_fullscreen_desc">发送端接入时自动进入全屏</string>
     <string name="setting_keep_screen_on">保持屏幕常亮</string>
     <string name="setting_keep_screen_on_desc">发送端连接期间屏幕不会熄灭</string>
     <string name="setting_advertise_video">宣告支持 AirPlay 视频</string>
-    <string name="setting_advertise_video_desc">关闭后，视频只能作为纯音频串流投放</string>
+    <string name="setting_advertise_video_desc">关闭后，视频只能以纯声音方式投放</string>
     <string name="setting_advertise_mirroring">宣告支持屏幕镜像</string>
     <string name="setting_advertise_mirroring_desc">关闭后，本机不会出现在屏幕镜像的设备列表里</string>
     <string name="setting_advertise_audio">宣告支持 AirPlay 音频</string>
     <string name="setting_advertise_audio_desc">关闭后，本机只能用于屏幕镜像，且不会出现在音乐播放器的设备列表里</string>
     <string name="setting_alac">宣告支持 ALAC 编码</string>
-    <string name="setting_alac_desc">在 mDNS 记录中提供 ALAC；用于音乐串流</string>
+    <string name="setting_alac_desc">在 mDNS 记录中提供 ALAC；用于音乐播放</string>
     <string name="setting_aac">宣告支持 AAC 编码</string>
     <string name="setting_aac_desc">在 mDNS 记录中提供 AAC-ELD/AAC-LC；用于屏幕镜像的声音</string>
     <string name="setting_launch_on_connect">接入时打开本应用</string>
@@ -133,7 +133,7 @@
     <string name="setting_max_fps_desc">向发送端宣告的最大帧率</string>
     <string name="setting_max_fps_placeholder">FPS</string>
     <string name="setting_overscanned">过扫描</string>
-    <string name="setting_overscanned_desc">为全屏过扫描的显示设备在画面四周添加像素边界</string>
+    <string name="setting_overscanned_desc">画面四周留出一圈像素边，给会把画面放大的老电视用</string>
     <string name="chip_custom">自定义</string>
     <string name="chip_device_portrait">竖屏</string>
     <string name="chip_device_landscape">横屏</string>
@@ -142,7 +142,7 @@
     <string name="setting_h265">H.265 (HEVC)</string>
     <string name="setting_h265_desc">“自动”档只会使用已知可用的 H.265 解码器</string>
     <string name="setting_enforce_sdr">MediaFormat.KEY_COLOR_TRANSFER</string>
-    <string name="setting_enforce_sdr_desc">将视频标记为受限 SDR；关闭后 HDR 片源可以原样直通</string>
+    <string name="setting_enforce_sdr_desc">将视频标记为 SDR（标准动态范围）；关闭后 HDR 片源可原样输出</string>
     <string name="setting_sw_alac">强制使用软件 ALAC 解码器</string>
     <string name="setting_sw_alac_desc">始终用软件 ALAC 解码器代替系统解码器，可能增加延迟</string>
     <string name="setting_sw_aac">强制使用软件 AAC 解码器</string>
@@ -166,7 +166,7 @@
     <string name="setting_low_latency_desc">音频输出使用低延迟解码；更耗电，占用更多 CPU</string>
     <string name="setting_scheduled_output_buffer_release">对齐帧节奏</string>
     <string name="setting_scheduled_output_buffer_release_desc">按每帧的时间戳，把解码帧安排到对应的 VSYNC 输出</string>
-    <string name="setting_audio_delay">覆盖音频延迟</string>
+    <string name="setting_audio_delay">手动指定音频延迟</string>
     <string name="setting_audio_delay_desc">设置报告给发送端的自定义音频延迟</string>
     <string name="audio_delay_value">%d 毫秒</string>
     <string name="setting_audio_auto_buffer">自动调整软件音频缓冲</string>
@@ -180,13 +180,13 @@
         <item>最稳定</item>
     </string-array>
     <string name="setting_audio_cushion_ms">软件音频缓冲（毫秒）</string>
-    <string name="setting_audio_cushion_ms_desc">用于吸收网络和解码器抖动的缓冲：越短延迟越低；越长杂音越少</string>
+    <string name="setting_audio_cushion_ms_desc">用于吸收网络和解码器抖动的缓冲：越短延迟越低；越长越不容易断音</string>
     <string name="setting_oboe_buffer_frames">硬件输出缓冲（帧）</string>
     <string name="setting_oboe_buffer_frames_desc">本应用与音频设备之间的流缓冲，仅用于吸收 CPU 调度抖动。保持 0 为自动调整。</string>
     <string name="setting_debug_overlay">显示调试浮层</string>
-    <string name="setting_debug_overlay_desc">在视频上叠加串流统计：编码、FPS、码率、抖动、帧数、丢帧</string>
+    <string name="setting_debug_overlay_desc">在画面上叠加播放统计：编码、FPS、码率、抖动、帧数、丢帧</string>
     <string name="setting_benchmark_log">启用调试日志</string>
-    <string name="setting_benchmark_log_desc">把串流统计记录到 logcat：编码、FPS、码率、抖动、帧数、丢帧</string>
+    <string name="setting_benchmark_log_desc">把播放统计写进 logcat：编码、FPS、码率、抖动、帧数、丢帧</string>
 
     <!-- Debug overlay -->
     <string name="debug_section_video">视频</string>
