@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPlay 接收端</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">AirPlay 服务</string>
+    <string name="notification_title">AirPlay 服务运行中</string>
+    <string name="notification_text">正在等待 AirPlay 连接</string>
+    <string name="notification_pin_title">需要 AirPlay PIN 码</string>
+    <string name="notification_pin_text">PIN 码：%1$s</string>
+    <string name="stop_service">停止</string>
+
+    <!-- Tabs -->
+    <string name="tab_overview">概览</string>
+    <string name="tab_logs">日志</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- Overview -->
+    <string name="server_stopped">服务已停止</string>
+    <string name="waiting_for_connection">正在等待连接……</string>
+    <string name="waiting_for_playback">请在发送端按下播放……</string>
+    <string name="error_starting_server">服务启动出错</string>
+    <string name="connected_count">已连接 %d 台设备</string>
+    <string name="error_label">错误</string>
+    <string name="stopped_label">已停止</string>
+    <string name="btn_start">开始</string>
+    <string name="btn_stop">停止</string>
+    <string name="btn_allow">允许</string>
+    <string name="btn_open_settings">打开设置</string>
+    <string name="local_network_label">需要“附近设备”权限</string>
+    <string name="local_network_desc">允许访问附近的设备，AirPlay 设备才能发现并连接到本机</string>
+    <string name="unknown_track">未知</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_pip">画中画</string>
+    <string name="cd_fullscreen">全屏</string>
+    <string name="cd_exit_fullscreen">退出全屏</string>
+    <string name="cd_cover_art">封面图</string>
+    <string name="cd_play_pause">播放/暂停</string>
+    <string name="cd_rewind">快退</string>
+    <string name="cd_fast_forward">快进</string>
+    <string name="volume_server">接收端音量</string>
+    <string name="volume_client">发送端音量</string>
+    <string name="volume_value">%1$d%%</string>
+    <string name="cd_download">下载视频</string>
+    <string name="cd_cancel_download">取消下载</string>
+
+    <!-- Video download -->
+    <string name="download_saved">已保存到 %1$s</string>
+    <string name="download_failed">下载失败</string>
+
+    <!-- Player gestures -->
+    <string name="gesture_seek_seconds">%1$d 秒</string>
+    <string name="seconds_short">%1$d 秒</string>
+    <string name="select_playback_speed">播放速度</string>
+    <string name="cd_reset_speed">恢复原速</string>
+    <string name="skip_silence">跳过静音</string>
+
+    <!-- Player controls -->
+    <string name="cd_back">返回</string>
+    <string name="cd_copy_url">复制视频链接</string>
+    <string name="cd_rotate">旋转屏幕</string>
+    <string name="cd_lock_controls">锁定控制按钮</string>
+    <string name="cd_unlock_controls">解锁控制按钮</string>
+    <string name="scale_best_fit">适应屏幕</string>
+    <string name="scale_stretch">拉伸</string>
+    <string name="scale_crop">裁剪</string>
+    <string name="scale_hundred_percent">100%</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_pin_title">AirPlay PIN 码</string>
+    <string name="btn_ok">确定</string>
+
+    <!-- Logs screen -->
+    <string name="btn_export">导出</string>
+    <string name="btn_clear">清空</string>
+    <string name="export_logs_chooser_title">导出日志</string>
+
+    <!-- Settings sections -->
+    <string name="section_server">服务</string>
+    <string name="section_connection">连接</string>
+    <string name="section_display">显示</string>
+    <string name="section_decode">解码</string>
+    <string name="section_developer">开发者</string>
+
+    <!-- Settings: Server -->
+    <string name="setting_server_name">服务名称</string>
+    <string name="setting_server_port">服务端口</string>
+    <string name="setting_auto_start">自动启动服务</string>
+    <string name="setting_auto_start_desc">打开应用时自动启动 AirPlay 服务</string>
+    <string name="setting_boot_auto_start">开机自动启动服务</string>
+    <string name="setting_boot_auto_start_desc">设备开机后自动启动 AirPlay 服务</string>
+    <string name="setting_run_in_background">后台运行</string>
+    <string name="setting_run_in_background_desc">离开应用后服务继续运行</string>
+
+    <!-- Settings: Connection -->
+    <string name="setting_require_pin">需要 PIN 码（测试版）</string>
+    <string name="setting_require_pin_desc">每次新连接都要求输入 4 位 PIN 码</string>
+    <string name="setting_allow_new_conn">允许新连接</string>
+    <string name="setting_allow_new_conn_desc">有新发送端接入时，断开当前发送端</string>
+
+    <!-- Settings: Display -->
+    <string name="setting_idle_preview">待机画面预览</string>
+    <string name="setting_idle_preview_desc">等待连接时也显示视频画面</string>
+    <string name="setting_auto_fullscreen">自动进入全屏</string>
+    <string name="setting_auto_fullscreen_desc">发送端接入时自动进入全屏</string>
+    <string name="setting_keep_screen_on">保持屏幕常亮</string>
+    <string name="setting_keep_screen_on_desc">发送端连接期间屏幕不会熄灭</string>
+    <string name="setting_advertise_video">宣告支持 AirPlay 视频</string>
+    <string name="setting_advertise_video_desc">关闭后，视频只能作为纯音频串流投放</string>
+    <string name="setting_advertise_mirroring">宣告支持屏幕镜像</string>
+    <string name="setting_advertise_mirroring_desc">关闭后，本机不会出现在屏幕镜像的设备列表里</string>
+    <string name="setting_advertise_audio">宣告支持 AirPlay 音频</string>
+    <string name="setting_advertise_audio_desc">关闭后，本机只能用于屏幕镜像，且不会出现在音乐播放器的设备列表里</string>
+    <string name="setting_alac">宣告支持 ALAC 编码</string>
+    <string name="setting_alac_desc">在 mDNS 记录中提供 ALAC；用于音乐串流</string>
+    <string name="setting_aac">宣告支持 AAC 编码</string>
+    <string name="setting_aac_desc">在 mDNS 记录中提供 AAC-ELD/AAC-LC；用于屏幕镜像的声音</string>
+    <string name="setting_launch_on_connect">接入时打开本应用</string>
+    <string name="setting_launch_on_connect_desc">发送端接入时显示本应用界面</string>
+    <string name="setting_launch_on_connect_no_permission">点按以授予“显示在其他应用上层”权限</string>
+    <string name="setting_discovery">发现方式</string>
+    <string name="setting_discovery_all_desc">在所有可用的网络接口上宣告，使用 NsdManager。</string>
+    <string name="setting_discovery_usb_desc">仅通过 USB 网络共享宣告，强制走有线连接，使用自带的 mDNS 应答器。</string>
+    <string name="chip_all_networks">所有网络</string>
+    <string name="chip_usb_only">仅 USB</string>
+    <string name="setting_resolution">分辨率</string>
+    <string name="setting_resolution_desc">向发送端宣告的视频分辨率</string>
+    <string name="setting_resolution_placeholder">[W]x[H]</string>
+    <string name="setting_resolution_width">宽度</string>
+    <string name="setting_resolution_height">高度</string>
+    <string name="setting_max_fps">最大 FPS</string>
+    <string name="setting_max_fps_desc">向发送端宣告的最大帧率</string>
+    <string name="setting_max_fps_placeholder">FPS</string>
+    <string name="setting_overscanned">过扫描</string>
+    <string name="setting_overscanned_desc">为全屏过扫描的显示设备在画面四周添加像素边界</string>
+    <string name="chip_custom">自定义</string>
+    <string name="chip_device_portrait">竖屏</string>
+    <string name="chip_device_landscape">横屏</string>
+
+    <!-- Settings: Decode -->
+    <string name="setting_h265">H.265 (HEVC)</string>
+    <string name="setting_h265_desc">“自动”档只会使用已知可用的 H.265 解码器</string>
+    <string name="setting_enforce_sdr">MediaFormat.KEY_COLOR_TRANSFER</string>
+    <string name="setting_enforce_sdr_desc">将视频标记为受限 SDR；关闭后 HDR 片源可以原样直通</string>
+    <string name="setting_sw_alac">强制使用软件 ALAC 解码器</string>
+    <string name="setting_sw_alac_desc">始终用软件 ALAC 解码器代替系统解码器，可能增加延迟</string>
+    <string name="setting_sw_aac">强制使用软件 AAC 解码器</string>
+    <string name="setting_sw_aac_desc">始终用软件 AAC 解码器代替系统解码器，可能增加延迟</string>
+    <string name="setting_sync_client_volume">同步发送端音量</string>
+    <string name="setting_sync_client_volume_desc">自动用发送端音量控制接收端音量</string>
+
+    <!-- Settings: Developer -->
+    <string name="setting_developer_options">开发者选项</string>
+    <string name="setting_developer_options_desc">显示面向高级用户的选项</string>
+    <string name="setting_key_allow_frame_drop">MediaFormat.KEY_ALLOW_FRAME_DROP</string>
+    <string name="setting_key_allow_frame_drop_desc">允许视频解码器在内部丢帧以便跟上播放（Android 10 及以上）</string>
+    <string name="setting_realtime_decoder_priority">MediaFormat.KEY_PRIORITY</string>
+    <string name="setting_realtime_decoder_priority_desc">为音频解码器申请实时调度</string>
+    <string name="setting_operating_rate">MediaFormat.KEY_OPERATING_RATE</string>
+    <string name="setting_operating_rate_desc">向解码器申请最高运行速率</string>
+    <string name="chip_auto">自动</string>
+    <string name="chip_on">开</string>
+    <string name="chip_off">关</string>
+    <string name="setting_low_latency">低延迟</string>
+    <string name="setting_low_latency_desc">音频输出使用低延迟解码；更耗电，占用更多 CPU</string>
+    <string name="setting_scheduled_output_buffer_release">对齐帧节奏</string>
+    <string name="setting_scheduled_output_buffer_release_desc">按每帧的时间戳，把解码帧安排到对应的 VSYNC 输出</string>
+    <string name="setting_audio_delay">覆盖音频延迟</string>
+    <string name="setting_audio_delay_desc">设置报告给发送端的自定义音频延迟</string>
+    <string name="audio_delay_value">%d 毫秒</string>
+    <string name="setting_audio_auto_buffer">自动调整软件音频缓冲</string>
+    <string name="setting_audio_auto_buffer_desc">根据网络状况和设备性能，自适应调整软件音频缓冲；滑块控制缓冲可吸收多少抖动</string>
+    <string name="audio_adaptive_value">%1$d%% (%2$s)</string>
+    <string-array name="audio_adaptive_step_names">
+        <item>最低延迟</item>
+        <item>更低延迟</item>
+        <item>均衡</item>
+        <item>更稳定</item>
+        <item>最稳定</item>
+    </string-array>
+    <string name="setting_audio_cushion_ms">软件音频缓冲（毫秒）</string>
+    <string name="setting_audio_cushion_ms_desc">用于吸收网络和解码器抖动的缓冲：越短延迟越低；越长杂音越少</string>
+    <string name="setting_oboe_buffer_frames">硬件输出缓冲（帧）</string>
+    <string name="setting_oboe_buffer_frames_desc">本应用与音频设备之间的流缓冲，仅用于吸收 CPU 调度抖动。保持 0 为自动调整。</string>
+    <string name="setting_debug_overlay">显示调试浮层</string>
+    <string name="setting_debug_overlay_desc">在视频上叠加串流统计：编码、FPS、码率、抖动、帧数、丢帧</string>
+    <string name="setting_benchmark_log">启用调试日志</string>
+    <string name="setting_benchmark_log_desc">把串流统计记录到 logcat：编码、FPS、码率、抖动、帧数、丢帧</string>
+
+    <!-- Debug overlay -->
+    <string name="debug_section_video">视频</string>
+    <string name="debug_section_audio">音频</string>
+    <string name="debug_section_network">网络</string>
+    <string name="debug_video">%1$s %2$s</string>
+    <string name="debug_fps_bitrate">FPS：%1$d  码率：%2$s</string>
+    <string name="debug_frames_drops">帧数：%1$d  丢帧：%2$d</string>
+    <string name="debug_jitter">抖动：%1$s</string>
+    <string name="debug_audio">%1$s  接收端：%2$d%%  发送端：%3$d%%</string>
+    <string name="debug_audio_buffer">缓冲：%1$d 毫秒（目标：%2$d 毫秒）</string>
+    <string name="debug_audio_glitch">卡顿：trim=%1$d drop=%2$d sil=%3$d ur=%4$d xrun=%5$d</string>
+    <string name="debug_audio_decode">解码：%1$s</string>
+    <string name="debug_clients">发送端：%1$d</string>
+</resources>
